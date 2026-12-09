@@ -1,16 +1,41 @@
-## Hi there 👋
+Hi, I'm Carles Gili 👋
+Marketing × Engineering × AI · Building agentic AI for B2B and export growth
 
-<!--
-**carlesgili/carlesgili** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Marketing, technology and internationalisation consultant since 2013 (+150 projects), and partner and CMO at Metacom Inbound Marketing. Telecommunications engineer by training. Accredited ACCIÓ export strategy advisor since 2020, and SEO, SEM and digital marketing lecturer since 2014.
 
-Here are some ideas to get you started:
+Right now I'm applying AI and agents to my own work and projects. The main one is Katalia.net, a platform built with AI agents to give Catalan manufacturers international visibility.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧭 What I do
+SEO, SEM and Google Ads: strategy, execution and performance analysis (GA4, Search Console).
+Internationalisation and digital business for SMEs: market analysis and prioritisation, value proposition, sales action plans and online launch.
+Ecommerce and international digital channels: own stores, marketplaces and CRM.
+AI for marketing: AI agents, conversational assistants and SEO/GEO.
+🤖 Building with AI
+Katalia.net: a directory of Catalan manufacturers with a product showcase, foreign trade data (Idescat and ACCIÓ) and an AI assistant that answers questions about the listed companies. Concept and project lead.
+A team of Grok Bot assistants: I run a team of specialised AI assistants for my website (content, SEO, WordPress, images and analytics), my teaching and other areas. Each one has its own context, memory and routines.
+📌 How Katalia is structured: architecture, specialities and how it's built with AI agents.
+
+<!-- Replace "#" with the Katalia repository URL once it's published. -->
+🎓 Teaching
+University lecturer and trainer since 2014:
+
+ESRP – Escola Superior de Relacions Públiques (Universitat de Barcelona): lecturer in Strategic Marketing and Digital Marketing (since 2019), SEO and SEM, plus an in-person Google Ads intensive.
+La Salle: trainer.
+Tecnocampus (Universitat Pompeu Fabra), Mataró: trainer, currently teaching a masterclass on digital analytics applied to AI.
+Escuela de Empresa: online introductory workshop on SEM and Google Ads.
+Speaker and trainer at PIMEC and other institutions.
+Google Ads certified.
+
+🎓 Education
+Technical Engineering in Telecommunications, Electronic Systems · UAB · 2010
+Degree in Market Research and Techniques · UAB · 2013
+Degree in Advertising and Public Relations · Universitat Ramon Llull (Blanquerna) · 2013
+🛠️ Tools
+Marketing: Google Ads · GA4 · Search Console · HubSpot · Mautic · Shopify · WordPress · Social Ads · SEO/GEO
+
+AI & building: Grok Bot · ChatGPT · Claude · Gemini · Obsidian · GitHub
+
+🔗 Links
+Website · LinkedIn · X · YouTube · Katalia.net
+
+📍 Barcelona · 🗣️ Catalan · Spanish · English
