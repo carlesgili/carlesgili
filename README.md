@@ -18,8 +18,7 @@ Right now I'm applying AI and agents to my own work and projects. The main one i
 - **[Katalia.net](https://katalia.net):** a directory of Catalan manufacturers with a product showcase, foreign trade data (Idescat and ACCIÓ) and an AI assistant that answers questions about the listed companies. Concept and project lead.
 - **A team of Grok Bot assistants:** I run a team of specialised AI assistants for my website (content, SEO, WordPress, images and analytics), my teaching and other areas. Each one has its own context, memory and routines.
 
-📌 **[How Katalia is structured](#)**: architecture, specialities and how it's built with AI agents.
-<!-- Replace "#" with the Katalia repository URL once it's published. -->
+📌 **[How Katalia is structured](https://github.com/carlesgili/Katalia-Structure)**: architecture, specialities and how it's built with AI agents.
 
 ## 🎓 Teaching
 
