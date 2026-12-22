@@ -20,6 +20,8 @@ Right now I'm applying AI and agents to my own work and projects. The main one i
 
 📌 **[How Katalia is structured](https://github.com/carlesgili/Katalia-Structure)**: architecture, specialities and how it's built with AI agents.
 
+📌 **[University-AI-Agents](https://github.com/carlesgili/University-AI-Agents)**: multi-agent Grok Bot architecture to eliminate university teaching bureaucracy (Google Ads sandbox MCC + 9 sub-accounts, 2026 curriculum & Moodle ops, multimodal grading calibration, and local-first video R&D).
+
 ## 🎓 Teaching
 
 University lecturer and trainer since 2014:
